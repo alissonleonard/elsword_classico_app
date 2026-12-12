@@ -1,0 +1,182 @@
+[
+  {
+    "id": "elsword",
+    "nome": "Elsword",
+    "classes": [
+      {
+        "primeira": "Cavaleiro Duelista",
+        "segunda": "Lorde"
+      },
+      {
+        "primeira": "Cavaleiro Arcano",
+        "segunda": "Cavaleiro Rúnico"
+      },
+      {
+        "primeira": "Cavaleiro Artífice",
+        "segunda": "Insurgente"
+      }
+    ]
+  },
+  {
+    "id": "aisha",
+    "nome": "Aisha",
+    "classes": [
+      {
+        "primeira": "Maga Elemental",
+        "segunda": "Mestra Elemental"
+      },
+      {
+        "primeira": "Maga do Oculto",
+        "segunda": "Princesa das Trevas"
+      },
+      {
+        "primeira": "Maga de Combate",
+        "segunda": "Feiticeira Dimensional"
+      }
+    ]
+  },
+  {
+    "id": "rena",
+    "nome": "Rena",
+    "classes": [
+      {
+        "primeira": "Arqueira de Combate",
+        "segunda": "Dama dos Ventos"
+      },
+      {
+        "primeira": "Arqueira de Elite",
+        "segunda": "Mestra Arqueira"
+      },
+      {
+        "primeira": "Arqueira de Caça",
+        "segunda": "Guardiã da Noite"
+      }
+    ]
+  },
+  {
+    "id": "raven",
+    "nome": "Raven",
+    "classes": [
+      {
+        "primeira": "Mercenário Espadachim",
+        "segunda": "Mestre da Espada"
+      },
+      {
+        "primeira": "Mercenário do Abismo",
+        "segunda": "Renegado"
+      },
+      {
+        "primeira": "Mercenário Artilheiro",
+        "segunda": "General Bélico"
+      }
+    ]
+  },
+  {
+    "id": "eve",
+    "nome": "Eve",
+    "classes": [
+      {
+        "primeira": "Código Devastação",
+        "segunda": "Código Nêmesis"
+      },
+      {
+        "primeira": "Código Arquitetura",
+        "segunda": "Código Imperatriz"
+      },
+      {
+        "primeira": "Código Electra",
+        "segunda": "Código Serafim"
+      }
+    ]
+  },
+  {
+    "id": "chung",
+    "nome": "Chung",
+    "classes": [
+      {
+        "primeira": "Guardião Defensor",
+        "segunda": "Paladino"
+      },
+      {
+        "primeira": "Guardião Atirador",
+        "segunda": "Executor"
+      },
+      {
+        "primeira": "Guardião Bélico",
+        "segunda": "Comandante"
+      }
+    ]
+  },
+  {
+    "id": "ara",
+    "nome": "Ara",
+    "classes": [
+      {
+        "primeira": "Shien Aprendiz",
+        "segunda": "Sakra Devanam"
+      },
+      {
+        "primeira": "Mahra Aprendiz",
+        "segunda": "Yama Raja"
+      },
+      {
+        "primeira": "Yokai Aprendiz",
+        "segunda": "Asura"
+      }
+    ]
+  },
+  {
+    "id": "elesis",
+    "nome": "Elesis",
+    "classes": [
+      {
+        "primeira": "Cavaleira Duelista",
+        "segunda": "Grande Mestra"
+      },
+      {
+        "primeira": "Cavaleira das Chamas",
+        "segunda": "Coração Flamejante"
+      },
+      {
+        "primeira": "Cavaleira das Trevas",
+        "segunda": "Vingadora Escarlate"
+      }
+    ]
+  },
+  {
+    "id": "add",
+    "nome": "Add",
+    "classes": [
+      {
+        "primeira": "Rastreador Psíquico",
+        "segunda": "Psyker"
+      },
+      {
+        "primeira": "Rastreador Arquiteto",
+        "segunda": "Regente"
+      },
+      {
+        "primeira": "Rastreador Temporal",
+        "segunda": "Esper Diabólico"
+      }
+    ]
+  },
+  {
+    "id": "lu_ciel",
+    "nome": "Lu/Ciel",
+    "classes": [
+      {
+        "primeira": "Quiliarca",
+        "segunda": "Lorde das Trevas"
+      },
+      {
+        "primeira": "Guarda Real",
+        "segunda": "Aristocrata"
+      },
+      {
+        "primeira": "Diabla",
+        "segunda": "Profano"
+      }
+    ]
+  }
+]

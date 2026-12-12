@@ -1,0 +1,31 @@
+Crie uma função/calculadora de aprimoramento de equipamentos baseada no sistema do jogo Elsword (níveis +0 até +12).
+
+Entradas (Inputs):
+- Ataque Físico Base (valor no +0)
+- Ataque Mágico Base (valor no +0)
+- Nível de Aprimoramento desejado (inteiro de 0 a 12)
+
+Regra de Cálculo:
+O status final deve ser calculado multiplicando o status base (+0) pelo multiplicador correspondente ao nível escolhido, usando a seguinte tabela fixa:
+- Nível 0: 1.00 (100%)
+- Nível 1: 1.03 (103%)
+- Nível 2: 1.06 (106%)
+- Nível 3: 1.09 (109%)
+- Nível 4: 1.16 (116%)
+- Nível 5: 1.23 (123%)
+- Nível 6: 1.30 (130%)
+- Nível 7: 1.45 (145%)
+- Nível 8: 1.60 (160%)
+- Nível 9: 1.75 (175%)
+- Nível 10: 2.15 (215%)
+- Nível 11: 2.55 (255%)
+- Nível 12: 2.95 (295%)
+
+Fórmula:
+Status_Final = Math.floor(Status_Base * Multiplicador[Nivel])
+
+Saídas esperadas (Outputs):
+- Valor final do Ataque Físico
+- Valor final do Ataque Mágico
+- Diferença numérica ganha em relação ao +0 (Status_Final - Status_Base)
+- Porcentagem total aplicada

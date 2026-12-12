@@ -1,0 +1,267 @@
+{
+  "dica_grupo": "Para upar em PT, formem o grupo só quando todos estiverem no nível 9, no Field de Elder.",
+  "tempos_ate_nivel_maximo": [
+    {
+      "grupo": "Solo",
+      "tempo": "4h00"
+    },
+    {
+      "grupo": "Duo",
+      "tempo": "3h00"
+    },
+    {
+      "grupo": "Trio",
+      "tempo": "2h15"
+    },
+    {
+      "grupo": "Full",
+      "tempo": "1h45"
+    }
+  ],
+  "partes": [
+    {
+      "nome": "Lurensia",
+      "regioes": [
+        {
+          "id": "ruben",
+          "nome": "Ruben",
+          "etapas": [
+            {
+              "nivel_minimo": 2,
+              "nivel_maximo": 9,
+              "onde": "Field de Ruben",
+              "local": "Lago de Noah"
+            }
+          ]
+        },
+        {
+          "id": "elder",
+          "nome": "Elder",
+          "etapas": [
+            {
+              "nivel_minimo": 9,
+              "nivel_maximo": 12,
+              "onde": "1º Field de Elder",
+              "local": "Ponte Memorial do Wally",
+              "marcos": [
+                { "tipo": "grupo", "texto": "Nível 9: já dá para formar PT" }
+              ]
+            },
+            {
+              "nivel_minimo": 12,
+              "nivel_maximo": 13,
+              "onde": "Missão do Cubo de Up / Pet",
+              "local": "Floresta Sombria e Caverna do Benders",
+              "marcos": [
+                { "tipo": "missao", "texto": "Missão do Cubo de Up e do Pet" }
+              ]
+            },
+            {
+              "nivel_minimo": 13,
+              "nivel_maximo": 15,
+              "onde": "1º Field de Elder",
+              "local": "Ponte Memorial do Wally",
+              "marcos": [
+                { "tipo": "classe", "texto": "Ir à Entrada do Castelo do Wally e pegar a 1ª classe" }
+              ]
+            },
+            {
+              "nivel_minimo": 15,
+              "nivel_maximo": 19,
+              "onde": "2º Field de Elder",
+              "local": "Torre de Guarda Gêmea",
+              "marcos": [
+                { "tipo": "pet", "texto": "Alimentar o pet" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "besma",
+          "nome": "Besma",
+          "etapas": [
+            {
+              "nivel_minimo": 19,
+              "nivel_maximo": 26,
+              "onde": "1º Field de Besma",
+              "local": "Cataratas de Bethagara"
+            },
+            {
+              "nivel_minimo": 26,
+              "nivel_maximo": 32,
+              "onde": "3º Field de Besma",
+              "local": "Garganta Toretugera",
+              "marcos": [
+                { "tipo": "pet", "texto": "1ª evolução do pet" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "altera",
+          "nome": "Altera",
+          "etapas": [
+            {
+              "nivel_minimo": 32,
+              "nivel_maximo": 36,
+              "onde": "3º Field de Altera",
+              "local": "Fortaleza no Céu",
+              "marcos": [
+                { "tipo": "classe", "texto": "Pegar a 2ª classe só no nível 36, quando for para Peyita" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "peyita",
+          "nome": "Peyita",
+          "etapas": [
+            {
+              "nivel_minimo": 36,
+              "nivel_maximo": 40,
+              "onde": "4º Field de Besma",
+              "local": "Entrada do Peregrino"
+            },
+            {
+              "nivel_minimo": 40,
+              "nivel_maximo": 42,
+              "onde": "1º Field de Peyita",
+              "local": "Terreno do Peregrino"
+            },
+            {
+              "nivel_minimo": 42,
+              "nivel_maximo": 45,
+              "onde": "2º Field de Peyita",
+              "local": "Colina do Homem Morto"
+            }
+          ]
+        },
+        {
+          "id": "velder",
+          "nome": "Velder",
+          "etapas": [
+            {
+              "nivel_minimo": 45,
+              "nivel_maximo": 47,
+              "onde": "1º Field de Velder",
+              "local": "Estrada da Prosperidade"
+            },
+            {
+              "nivel_minimo": 47,
+              "nivel_maximo": 48,
+              "onde": "3º Field de Velder",
+              "local": "Estrada da Harmonia"
+            },
+            {
+              "nivel_minimo": 48,
+              "nivel_maximo": 52,
+              "onde": "4º Field de Velder",
+              "local": "Porto de Lurensia",
+              "marcos": [
+                { "tipo": "pet", "texto": "2ª evolução do pet" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Fluone",
+      "regioes": [
+        {
+          "id": "hamel",
+          "nome": "Hamel",
+          "etapas": [
+            {
+              "nivel_minimo": 52,
+              "nivel_maximo": 55,
+              "onde": "1º Field de Hamel",
+              "local": "Onda de Elime"
+            },
+            {
+              "nivel_minimo": 55,
+              "nivel_maximo": 57,
+              "onde": "2º Field de Hamel",
+              "local": "Cidade Assolada"
+            },
+            {
+              "nivel_minimo": 57,
+              "nivel_maximo": 59,
+              "onde": "3º Field de Hamel",
+              "local": "Canal Circular"
+            },
+            {
+              "nivel_minimo": 59,
+              "nivel_maximo": 61,
+              "onde": "4º Field de Hamel",
+              "local": "Túmulo de Noah"
+            }
+          ]
+        },
+        {
+          "id": "sander",
+          "nome": "Sander",
+          "etapas": [
+            {
+              "nivel_minimo": 61,
+              "nivel_maximo": 63,
+              "onde": "1º Field de Sander",
+              "local": "Templo do Vento"
+            },
+            {
+              "nivel_minimo": 63,
+              "nivel_maximo": 66,
+              "onde": "2º Field de Sander",
+              "local": "Território da Tribo Caluso"
+            },
+            {
+              "nivel_minimo": 66,
+              "nivel_maximo": 68,
+              "onde": "3º Field de Sander",
+              "local": "Cova de Sandtilus"
+            },
+            {
+              "nivel_minimo": 68,
+              "nivel_maximo": 72,
+              "onde": "4º Field de Sander",
+              "local": "Cratera de Behemoth"
+            }
+          ]
+        },
+        {
+          "id": "ranox",
+          "nome": "Ranox",
+          "etapas": [
+            {
+              "nivel_minimo": 72,
+              "nivel_maximo": 73,
+              "onde": "1º Field de Ranox",
+              "local": "Terra Cinzenta"
+            },
+            {
+              "nivel_minimo": 73,
+              "nivel_maximo": 76,
+              "onde": "2º Field de Ranox",
+              "local": "Planície das Fontes",
+              "marcos": [
+                { "tipo": "pet", "texto": "3ª evolução do pet" }
+              ]
+            },
+            {
+              "nivel_minimo": 76,
+              "nivel_maximo": 79,
+              "onde": "3º Field de Ranox",
+              "local": "Beirada do Desfiladeiro Vulcânico"
+            },
+            {
+              "nivel_minimo": 79,
+              "nivel_maximo": 80,
+              "onde": "4º Field de Ranox",
+              "local": "Ruínas Distantes"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

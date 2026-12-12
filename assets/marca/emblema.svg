@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="escudo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4B3BA0"/>
+      <stop offset="1" stop-color="#1B1646"/>
+    </linearGradient>
+    <linearGradient id="ouro" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE7A8"/>
+      <stop offset="0.5" stop-color="#E6B450"/>
+      <stop offset="1" stop-color="#B07A26"/>
+    </linearGradient>
+    <linearGradient id="lamina" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.5" stop-color="#DCE3F2"/>
+      <stop offset="0.51" stop-color="#A9B4D0"/>
+      <stop offset="1" stop-color="#7F8AAE"/>
+    </linearGradient>
+    <linearGradient id="cristal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#C9FBFF"/>
+      <stop offset="0.45" stop-color="#5FD3FF"/>
+      <stop offset="1" stop-color="#6B3CFF"/>
+    </linearGradient>
+    <radialGradient id="brilho" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7FE9FF" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#7FE9FF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- escudo -->
+  <path d="M132 150 Q256 112 380 150 L380 268 C380 352 324 414 256 452 C188 414 132 352 132 268 Z"
+        fill="url(#escudo)" stroke="url(#ouro)" stroke-width="16" stroke-linejoin="round"/>
+  <path d="M156 168 Q256 138 356 168 L356 268 C356 338 310 392 256 424 C202 392 156 338 156 268 Z"
+        fill="none" stroke="#E6B450" stroke-opacity="0.35" stroke-width="3"/>
+
+  <!-- lâmina -->
+  <path d="M256 28 L280 72 L280 326 L232 326 L232 72 Z" fill="url(#lamina)" stroke="#3A3F63" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M256 80 L256 312" stroke="#6E7AA3" stroke-width="5" stroke-linecap="round" stroke-opacity="0.7"/>
+
+  <!-- guarda, empunhadura e pomo -->
+  <path d="M168 322 Q256 300 344 322 Q356 326 352 338 Q344 350 330 348 Q256 334 182 348 Q168 350 160 338 Q156 326 168 322 Z"
+        fill="url(#ouro)" stroke="#6E4A14" stroke-width="4"/>
+  <rect x="243" y="346" width="26" height="74" rx="6" fill="#4A2E14" stroke="#6E4A14" stroke-width="3"/>
+  <path d="M243 366 H269 M243 386 H269 M243 406 H269" stroke="#E6B450" stroke-width="4"/>
+  <circle cx="256" cy="434" r="18" fill="url(#ouro)" stroke="#6E4A14" stroke-width="4"/>
+
+  <!-- cristal -->
+  <circle cx="256" cy="336" r="58" fill="url(#brilho)"/>
+  <path d="M256 296 L286 336 L256 378 L226 336 Z" fill="url(#cristal)" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M226 336 H286 M256 296 L246 336 L256 378 M256 296 L266 336 L256 378" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="2.5" fill="none"/>
+
+  <!-- brilhos -->
+  <path d="M318 78 L323 92 L337 97 L323 102 L318 116 L313 102 L299 97 L313 92 Z" fill="#FFE7A8"/>
+  <path d="M182 92 L185 101 L194 104 L185 107 L182 116 L179 107 L170 104 L179 101 Z" fill="#FFE7A8" fill-opacity="0.8"/>
+</svg>

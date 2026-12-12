@@ -1,0 +1,1 @@
+enum OrigemImagem { galeria, camera }

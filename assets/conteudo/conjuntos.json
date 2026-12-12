@@ -1,0 +1,476 @@
+[
+  {
+    "id": "grendizado_mecanico_mk4",
+    "nome": "Grendizado Mecânico MK-4",
+    "categoria": "secreta",
+    "regiao": "Elder",
+    "como_obter": "Feito na Forja da Vila de Elder, transferindo as propriedades de uma peça Secret de nível 70. A arma é descrita como feita no Laboratório Subterrâneo de Wally.",
+    "nivel_item": 98,
+    "nivel_necessario": 80,
+    "pecas": [
+      {
+        "nome": "Parte de Cima Grendizada Mecânica MK-4",
+        "tipo": "Parte de Cima",
+        "status": { "ataque_fisico": 179, "defesa_fisica": 417, "defesa_magica": 293, "hp": 7646 }
+      },
+      {
+        "nome": "Parte de Baixo Grendizada Mecânica MK-4",
+        "tipo": "Parte de Baixo",
+        "status": { "ataque_magico": 275, "defesa_fisica": 347, "defesa_magica": 351, "hp": 6554 }
+      },
+      {
+        "nome": "Luvas Grendizadas Mecânicas MK-4",
+        "tipo": "Luvas",
+        "status": { "ataque_fisico": 301, "defesa_fisica": 281, "defesa_magica": 296, "hp": 2313 }
+      },
+      {
+        "nome": "Sapatos Grendizados Mecânicos MK-4",
+        "tipo": "Sapatos",
+        "status": { "ataque_magico": 165, "defesa_fisica": 347, "defesa_magica": 234, "hp": 3277 }
+      },
+      {
+        "nome": "Visor Grendizado Mecânico MK-4",
+        "tipo": "Acessório de rosto (meio)",
+        "status": { "defesa_fisica": 30, "defesa_magica": 30 }
+      },
+      {
+        "nome": "Arma Grendizada Mecânica MK-4",
+        "tipo": "Arma",
+        "status": { "ataque_fisico": 6026, "ataque_magico": 5553, "hp": 2313 },
+        "variantes": [
+          "Espada Grendizada Mecânica MK-4 (Elsword)",
+          "Cajado Grendizado Mecânico MK-4 (Aisha)",
+          "Arco Grendizado Mecânico MK-4 (Rena)",
+          "Lâmina Grendizada Mecânica MK-4 (Raven)",
+          "Drones Grendizados Mecânicos MK-4 (Eve)",
+          "Canhão Grendizado Mecânico MK-4 (Chung)",
+          "Lança Grendizada Mecânica MK-4 (Ara)",
+          "Claymore Grendizada Mecânica MK-4 (Elesis)",
+          "Dínamos Grendizados Mecânicos MK-4 (Add)",
+          "Arma Dupla Grendizada Mecânica MK-4 (Lu/Ciel)"
+        ]
+      }
+    ],
+    "bonus": [
+      {
+        "pecas": 2,
+        "efeitos": [
+          "Dano Adicional +384",
+          "HP +7710"
+        ]
+      },
+      {
+        "pecas": 4,
+        "efeitos": [
+          "+2% de Poder de Ataque Físico",
+          "+2% de Poder de Ataque Mágico",
+          "+2% de Poder de Defesa Física",
+          "+2% de Poder de Defesa Mágica"
+        ]
+      },
+      {
+        "pecas": 5,
+        "efeitos": [
+          "Ao ser atacado: 7% de chance de aumentar a Defesa Física e Mágica em 1,5 vez (intervalo de 5 s)",
+          "Ao ser atacado com 35% de HP ou menos: 100% de resistência a Crítico, 100% de resistência a Dano Adicional e +15% de MP ao atacar, por 5 s (intervalo de 10 s)",
+          "MP Máximo +10%"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "grendizado_draconico",
+    "nome": "Grendizado Dracônico",
+    "categoria": "secreta",
+    "regiao": "Bethma",
+    "como_obter": "Feito no Ferreiro da Vila de Besma, transferindo as propriedades de uma peça Secret de nível 70.",
+    "nivel_item": 98,
+    "nivel_necessario": 80,
+    "pecas": [
+      {
+        "nome": "Parte de Cima Grendizada Dracônica",
+        "tipo": "Parte de Cima",
+        "status": { "ataque_fisico": 179, "defesa_fisica": 417, "defesa_magica": 293, "hp": 7646 }
+      },
+      {
+        "nome": "Parte de Baixo Grendizada Dracônica",
+        "tipo": "Parte de Baixo",
+        "status": { "ataque_magico": 275, "defesa_fisica": 347, "defesa_magica": 351, "hp": 6554 }
+      },
+      {
+        "nome": "Luvas Grendizadas Dracônicas",
+        "tipo": "Luvas",
+        "status": { "ataque_fisico": 301, "defesa_fisica": 281, "defesa_magica": 296, "hp": 2313 }
+      },
+      {
+        "nome": "Sapatos Grendizados Dracônicos",
+        "tipo": "Sapatos",
+        "status": { "ataque_magico": 165, "defesa_fisica": 347, "defesa_magica": 234, "hp": 3277 }
+      },
+      {
+        "nome": "Braçadeira Grendizada Dracônica",
+        "tipo": "Acessório (braço)",
+        "status": { "ataque_fisico": 26, "ataque_magico": 26, "defesa_fisica": 10, "defesa_magica": 10 }
+      },
+      {
+        "nome": "Arma Grendizada Dracônica",
+        "tipo": "Arma",
+        "status": { "ataque_fisico": 6026, "ataque_magico": 5553, "hp": 2313 },
+        "variantes": [
+          "Espada Grendizada Dracônica (Elsword)",
+          "Cajado Grendizado Dracônico (Aisha)",
+          "Arco Grendizado Dracônico (Rena)",
+          "Lâmina Grendizada Dracônica (Raven)",
+          "Drones Grendizados Dracônicos (Eve)",
+          "Canhão Grendizado Dracônico (Chung)",
+          "Lança Grendizada Dracônica (Ara)",
+          "Claymore Grendizada Dracônica (Elesis)",
+          "Dínamos Grendizados Dracônicos (Add)",
+          "Arma Dupla Grendizada Dracônica (Lu/Ciel)"
+        ]
+      }
+    ],
+    "bonus": [
+      {
+        "pecas": 2,
+        "efeitos": [
+          "Crítico +768"
+        ]
+      },
+      {
+        "pecas": 4,
+        "efeitos": [
+          "+2% de Poder de Ataque Físico",
+          "+2% de Poder de Ataque Mágico",
+          "+2% de Poder de Defesa Física",
+          "+2% de Poder de Defesa Mágica"
+        ]
+      },
+      {
+        "pecas": 5,
+        "efeitos": [
+          "5% de chance de soltar Fogos de Artifício durante o ataque",
+          "Velocidade de carga do Despertar +10% durante o modo Despertar",
+          "No modo Despertar: Chance de Crítico 100% por 7 s (intervalo de 30 s)",
+          "No modo Despertar: Chance de Crítico 20% por 7 s (intervalo de 30 s)",
+          "No modo Despertar: Dano Crítico +20% por 7 s (intervalo de 30 s)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "grendizado_alterasia_tipo_r",
+    "nome": "Grendizado Alterasia Tipo-R",
+    "categoria": "secreta",
+    "regiao": "Altera",
+    "como_obter": "Feito no Ferreiro da Vila de Altera, transferindo as propriedades de uma peça Secret de nível 70.",
+    "nivel_item": 98,
+    "nivel_necessario": 80,
+    "pecas": [
+      {
+        "nome": "Parte de Cima Grendizada Alterasia Tipo-R",
+        "tipo": "Parte de Cima",
+        "status": { "ataque_fisico": 179, "defesa_fisica": 417, "defesa_magica": 293, "hp": 7646 }
+      },
+      {
+        "nome": "Parte de Baixo Grendizada Alterasia Tipo-R",
+        "tipo": "Parte de Baixo",
+        "status": { "ataque_magico": 275, "defesa_fisica": 347, "defesa_magica": 351, "hp": 6554 }
+      },
+      {
+        "nome": "Luvas Grendizadas Alterasia Tipo-R",
+        "tipo": "Luvas",
+        "status": { "ataque_fisico": 301, "defesa_fisica": 281, "defesa_magica": 296, "hp": 2313 }
+      },
+      {
+        "nome": "Sapatos Grendizados Alterasia Tipo-R",
+        "tipo": "Sapatos",
+        "status": { "ataque_magico": 165, "defesa_fisica": 347, "defesa_magica": 234, "hp": 3277 }
+      },
+      {
+        "nome": "Espora Grendizada Alterasia Tipo-R",
+        "tipo": "Acessório (peça de baixo)",
+        "status": { "ataque_fisico": 20, "ataque_magico": 20, "defesa_fisica": 15, "defesa_magica": 15 }
+      },
+      {
+        "nome": "Arma Grendizada Alterasia Tipo-R",
+        "tipo": "Arma",
+        "status": { "ataque_fisico": 6026, "ataque_magico": 5553, "hp": 2313 },
+        "variantes": [
+          "Espada Grendizada Alterasia Tipo-R (Elsword)",
+          "Cajado Grendizado Alterasia Tipo-R (Aisha)",
+          "Arco Grendizado Alterasia Tipo-R (Rena)",
+          "Lâmina Grendizada Alterasia Tipo-R (Raven)",
+          "Drones Grendizados Alterasia Tipo-R (Eve)",
+          "Canhão Grendizado Alterasia Tipo-R (Chung)",
+          "Lança Grendizada Alterasia Tipo-R (Ara)",
+          "Claymore Grendizada Alterasia Tipo-R (Elesis)",
+          "Dínamos Grendizados Alterasia Tipo-R (Add)",
+          "Arma Dupla Grendizada Alterasia Tipo-R (Lu/Ciel)"
+        ]
+      }
+    ],
+    "bonus": [
+      {
+        "pecas": 2,
+        "efeitos": [
+          "Velocidade de Ataque +768"
+        ]
+      },
+      {
+        "pecas": 4,
+        "efeitos": [
+          "+2% de Poder de Ataque Físico",
+          "+2% de Poder de Ataque Mágico",
+          "+2% de Poder de Defesa Física",
+          "+2% de Poder de Defesa Mágica"
+        ]
+      },
+      {
+        "pecas": 5,
+        "efeitos": [
+          "Ao atacar: 5% de chance de MP +7",
+          "Ao atacar: 3% de chance de aumentar a aquisição de MP e a velocidade por 7 s",
+          "+5% de chance de desencadear sozinho um efeito elemental (só ao usar o mesmo efeito elemental)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "grendizado_guilito_berserker",
+    "nome": "Grendizado do Guilito Berserker",
+    "categoria": "secreta",
+    "regiao": "Velder",
+    "como_obter": "Feito na Forja dos Subúrbios, em Velder, transferindo as propriedades de uma peça Secret de nível 70.",
+    "nivel_item": 98,
+    "nivel_necessario": 80,
+    "pecas": [
+      {
+        "nome": "Parte de Cima Grendizada do Guilito Berserker",
+        "tipo": "Parte de Cima",
+        "status": { "ataque_fisico": 179, "defesa_fisica": 417, "defesa_magica": 293, "hp": 7646 }
+      },
+      {
+        "nome": "Parte de Baixo Grendizada do Guilito Berserker",
+        "tipo": "Parte de Baixo",
+        "status": { "ataque_magico": 275, "defesa_fisica": 347, "defesa_magica": 351, "hp": 6554 }
+      },
+      {
+        "nome": "Luvas Grendizadas do Guilito Berserker",
+        "tipo": "Luvas",
+        "status": { "ataque_fisico": 301, "defesa_fisica": 281, "defesa_magica": 296, "hp": 2313 }
+      },
+      {
+        "nome": "Sapatos Grendizados do Guilito Berserker",
+        "tipo": "Sapatos",
+        "status": { "ataque_magico": 165, "defesa_fisica": 347, "defesa_magica": 234, "hp": 3277 }
+      },
+      {
+        "nome": "Lentes Grendizadas do Guilito Berserker",
+        "tipo": "Acessório de rosto (meio)",
+        "status": { "ataque_fisico": 40, "ataque_magico": 40 }
+      },
+      {
+        "nome": "Arma Grendizada do Guilito Berserker",
+        "tipo": "Arma",
+        "status": { "ataque_fisico": 6026, "ataque_magico": 5553, "hp": 2313 },
+        "variantes": [
+          "Espada Grendizada do Guilito Berserker (Elsword)",
+          "Cajado Grendizado do Guilito Berserker (Aisha)",
+          "Arco Grendizado do Guilito Berserker (Rena)",
+          "Lâmina Grendizada do Guilito Berserker (Raven)",
+          "Drones Grendizados do Guilito Berserker (Eve)",
+          "Canhão Grendizado do Guilito Berserker (Chung)",
+          "Lança Grendizada do Guilito Berserker (Ara)",
+          "Claymore Grendizada do Guilito Berserker (Elesis)",
+          "Dínamos Grendizados do Guilito Berserker (Add)",
+          "Arma Dupla Grendizada do Guilito Berserker (Lu/Ciel)"
+        ]
+      }
+    ],
+    "bonus": [
+      {
+        "pecas": 2,
+        "efeitos": [
+          "Dano Adicional +768"
+        ]
+      },
+      {
+        "pecas": 4,
+        "efeitos": [
+          "+2% de Poder de Ataque Físico",
+          "+2% de Poder de Ataque Mágico",
+          "+2% de Poder de Defesa Física",
+          "+2% de Poder de Defesa Mágica"
+        ]
+      },
+      {
+        "pecas": 5,
+        "efeitos": [
+          "Ao atacar: 4% de chance de ganhar Chance de Crítico 25% e Gigante por 10 s",
+          "Ao atacar: 5% de chance de invocar a Nuvem de Trovões de Joakin",
+          "Ao atacar: 5% de chance de arremessar uma bomba",
+          "Ao ser atacado: 2% de chance de Dano Reduzido 100% por 5 s (intervalo de 5 s)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "grendizado_realeza_ancestral",
+    "nome": "Grendizado da Realeza Ancestral",
+    "categoria": "secreta",
+    "regiao": "Hamel",
+    "como_obter": "Feito no Ferreiro da Capital de Hamel, transferindo as propriedades de uma peça Secret de nível 70.",
+    "nivel_item": 98,
+    "nivel_necessario": 80,
+    "pecas": [
+      {
+        "nome": "Parte de Cima Grendizada da Realeza Ancestral",
+        "tipo": "Parte de Cima",
+        "status": { "ataque_fisico": 179, "defesa_fisica": 417, "defesa_magica": 293, "hp": 7646 }
+      },
+      {
+        "nome": "Parte de Baixo Grendizada da Realeza Ancestral",
+        "tipo": "Parte de Baixo",
+        "status": { "ataque_magico": 275, "defesa_fisica": 347, "defesa_magica": 351, "hp": 6554 }
+      },
+      {
+        "nome": "Luvas Grendizadas da Realeza Ancestral",
+        "tipo": "Luvas",
+        "status": { "ataque_fisico": 301, "defesa_fisica": 281, "defesa_magica": 296, "hp": 2313 }
+      },
+      {
+        "nome": "Sapatos Grendizados da Realeza Ancestral",
+        "tipo": "Sapatos",
+        "status": { "ataque_magico": 165, "defesa_fisica": 347, "defesa_magica": 234, "hp": 3277 }
+      },
+      {
+        "nome": "Asas Grendizadas da Realeza Ancestral",
+        "tipo": "Acessório (peça de baixo)",
+        "status": { "ataque_fisico": 28, "ataque_magico": 28, "defesa_fisica": 9, "defesa_magica": 9 }
+      },
+      {
+        "nome": "Arma Grendizada da Realeza Ancestral",
+        "tipo": "Arma",
+        "status": { "ataque_fisico": 6026, "ataque_magico": 5553, "hp": 2313 },
+        "variantes": [
+          "Espada Grendizada da Realeza Ancestral (Elsword)",
+          "Cajado Grendizado da Realeza Ancestral (Aisha)",
+          "Arco Grendizado da Realeza Ancestral (Rena)",
+          "Lâmina Grendizada da Realeza Ancestral (Raven)",
+          "Drones Grendizados da Realeza Ancestral (Eve)",
+          "Canhão Grendizado da Realeza Ancestral (Chung)",
+          "Lança Grendizada da Realeza Ancestral (Ara)",
+          "Claymore Grendizada da Realeza Ancestral (Elesis)",
+          "Dínamos Grendizados da Realeza Ancestral (Add)",
+          "Arma Dupla Grendizada da Realeza Ancestral (Lu/Ciel)"
+        ]
+      }
+    ],
+    "bonus": [
+      {
+        "pecas": 2,
+        "efeitos": [
+          "Crítico +384",
+          "Redução de Dano +576"
+        ]
+      },
+      {
+        "pecas": 4,
+        "efeitos": [
+          "+2% de Poder de Ataque Físico",
+          "+2% de Poder de Ataque Mágico",
+          "+2% de Poder de Defesa Física",
+          "+2% de Poder de Defesa Mágica"
+        ]
+      },
+      {
+        "pecas": 5,
+        "efeitos": [
+          "Ao ser atacado: 7% de chance de Defesa Aumentada por 12 s (intervalo de 12 s)",
+          "Ao atacar: 5% de chance de Recuperação de MP por 12 s",
+          "Ao atacar: 5% de chance de Ataque Aumentado por 12 s"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "henir_4a_dimensao",
+    "nome": "4ª Dimensão",
+    "categoria": "henir",
+    "como_obter": "Feito na lista de criação do Administrador de Tempo e Espaço de Henir.",
+    "nivel_item": 100,
+    "nivel_necessario": 80,
+    "pecas": [
+      {
+        "nome": "Parte de Cima da 4ª Dimensão",
+        "tipo": "Parte de Cima",
+        "status": { "ataque_fisico": 188, "defesa_fisica": 438, "defesa_magica": 308, "hp": 9894 }
+      },
+      {
+        "nome": "Parte de Baixo da 4ª Dimensão",
+        "tipo": "Parte de Baixo",
+        "status": { "ataque_magico": 289, "defesa_fisica": 365, "defesa_magica": 369, "hp": 8481 }
+      },
+      {
+        "nome": "Luvas da 4ª Dimensão",
+        "tipo": "Luvas",
+        "status": { "ataque_fisico": 313, "defesa_fisica": 292, "defesa_magica": 308, "hp": 2827 }
+      },
+      {
+        "nome": "Sapatos da 4ª Dimensão",
+        "tipo": "Sapatos",
+        "status": { "ataque_magico": 173, "defesa_fisica": 365, "defesa_magica": 246, "hp": 4241 }
+      },
+      {
+        "nome": "Arma da 4ª Dimensão",
+        "tipo": "Arma",
+        "status": { "ataque_fisico": 6330, "ataque_magico": 5833, "hp": 2956 },
+        "variantes": [
+          "Espada da 4ª Dimensão (Elsword)",
+          "Cajado da 4ª Dimensão (Aisha)",
+          "Arco da 4ª Dimensão (Rena)",
+          "Lâmina da 4ª Dimensão (Raven)",
+          "Drones da 4ª Dimensão (Eve)",
+          "Canhão da 4ª Dimensão (Chung)",
+          "Lança da 4ª Dimensão (Ara)",
+          "Claymore da 4ª Dimensão (Elesis)",
+          "Dínamos da 4ª Dimensão (Add)",
+          "Arma Dupla da 4ª Dimensão (Lu/Ciel)"
+        ]
+      }
+    ],
+    "bonus": [
+      {
+        "pecas": 2,
+        "efeitos": [
+          "+100 pontos de resistência a todos os atributos",
+          "+2% de chance de desencadear sozinho um efeito elemental (só ao usar o mesmo efeito elemental)"
+        ]
+      },
+      {
+        "pecas": 3,
+        "efeitos": [
+          "Ao atacar ou ser atacado, o MP aumenta em 10%",
+          "Dano Adicional +640"
+        ]
+      },
+      {
+        "pecas": 4,
+        "efeitos": [
+          "Crítico +640",
+          "Velocidade de Ataque +640",
+          "Redução de Dano +1280"
+        ]
+      },
+      {
+        "pecas": 5,
+        "efeitos": [
+          "5% de chance de causar dano duplo",
+          "+10% de Poder de Ataque Físico",
+          "+10% de Poder de Ataque Mágico"
+        ]
+      }
+    ]
+  }
+]

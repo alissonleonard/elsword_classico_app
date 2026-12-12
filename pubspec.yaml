@@ -1,0 +1,66 @@
+name: elsword_classico_app
+description: "Guia do servidor Elsword Clássico"
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  bloc: ^8.1.4
+  flutter_bloc: ^8.1.5
+  equatable: ^2.0.5
+  json_annotation: ^4.9.0
+  flutter_svg: ^2.1.0
+  image_picker: ^1.1.2
+  google_mlkit_text_recognition: ^0.15.0
+  shared_preferences: ^2.5.3
+  path_provider: ^2.1.5
+  path: ^1.9.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  json_serializable: ^6.8.0
+  build_runner: ^2.4.11
+  mocktail: ^1.0.4
+  bloc_test: ^9.1.7
+  flutter_launcher_icons: ^0.14.4
+  flutter_native_splash: ^2.4.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/conteudo/bosses.json
+    - assets/conteudo/conjuntos.json
+    - assets/conteudo/guia_up.json
+    - assets/conteudo/personagens.json
+    - assets/icones/pecas/
+    - assets/marca/emblema.svg
+
+# Ícone do app e splash nativa, gerados a partir de marca/ (ver marca/gerar_pngs.ps1).
+# Depois de mudar o emblema: dart run flutter_launcher_icons && dart run flutter_native_splash:create
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "marca/icone_app.png"
+  adaptive_icon_background: "marca/icone_fundo.png"
+  adaptive_icon_foreground: "marca/icone_frente.png"
+  # A margem da área segura já está no PNG.
+  adaptive_icon_foreground_inset: 0
+  min_sdk_android: 21
+
+flutter_native_splash:
+  android: true
+  ios: false
+  web: false
+  color: "#0F1020"
+  image: marca/splash.png
+  android_12:
+    color: "#0F1020"
+    image: marca/splash_android12.png
