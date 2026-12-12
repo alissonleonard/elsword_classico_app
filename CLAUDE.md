@@ -7,8 +7,9 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 Elsword Clássico é um app Flutter de guia para a comunidade do servidor privado Elsword Clássico: bosses, itens e sets, o que cada status faz e guias de up. É de uso privado, sem fins comerciais.
 
 - Flutter SDK: `^3.5.0` (desenvolvido no Flutter 3.24).
-- Somente Android, offline, locale fixado em `pt-BR`, modo retrato.
+- Somente Android, 100% local (sem permissão de internet no release; ver Android), locale fixado em `pt-BR`, modo retrato.
 - A estrutura segue o `nit_eletronico_new` (`C:\Aplicativos\nit_eletronico_new`). Na dúvida sobre um padrão, veja como o NIT faz.
+- O site estático é outro projeto, em `C:\Aplicativos\elsword_classico_site`, com cópia própria do conteúdo e cópia em JS das regras: mudanças de conteúdo ou de regra que devam valer no site precisam ser feitas lá também.
 
 ## Comandos Comuns
 
@@ -35,9 +36,6 @@ flutter test test/data/repository/boss_repository_test.dart   # arquivo único
 
 # Build de release
 flutter build apk --release
-
-# Site estático: atualizar os dados depois de mexer em assets/
-dart run tool/gerar_site.dart
 ```
 
 ## Arquitetura
@@ -157,21 +155,6 @@ Lista dos 10 personagens da versão 2015 (Elsword a Lu/Ciel), na ordem do jogo, 
 
 O nome da 2ª classe é o que vai para o perfil, então não pode se repetir entre personagens; o teste do conteúdo cobra isso. Trocar um nome depois de publicado faz os perfis que usavam o nome antigo pedirem a classe de novo.
 
-## Site estático (site/)
-
-Versão web do app em HTML, CSS e JavaScript puros, sem build e sem framework: abre com dois cliques em `site/index.html` (funciona em `file://`) e pode ser publicada em qualquer hospedagem estática, copiando a pasta `site/`. Tem as mesmas telas e as mesmas regras do app, com duas diferenças: o print é lido por um leitor próprio, que ainda não lê as resistências (o jogador digita essas seis), e os perfis ficam só no navegador (`localStorage`, chave `elsword-classico:perfis`, no mesmo formato JSON do app, com a foto reduzida como data URL).
-
-- **Sem módulos ES**: os scripts são clássicos e compartilham constantes globais (`DADOS`, `ICONES`, `Regras`, `UI`, `h`, `Curvas`, `LeitorPainel`, `Telas`, `Rotas`). A ordem dos `<script>` em [site/index.html](site/index.html) importa, e o [site/js/app.js](site/js/app.js) é sempre o último.
-- **[site/js/dados.js](site/js/dados.js)** é gerado: tem o conteúdo de `assets/conteudo/`, os SVGs das peças e o emblema. Mudou algo em `assets/`? Rode `dart run tool/gerar_site.dart`. O teste [test/conteudo/site_test.dart](test/conteudo/site_test.dart) falha enquanto o site estiver desatualizado.
-- **[site/js/leitor_painel.js](site/js/leitor_painel.js)** lê o print do painel ("Dungeon Stat.") sem OCR genérico e sem internet, comparando cada caractere com o desenho da fonte do jogo. Os números da grade são coloridos com contorno preto: a cor só localiza as manchas (o JPEG borra a cor em blocos de 2 × 2), a grade 5 × 3 é achada pelo desenho do painel (o que dá a escala do print) e os dígitos são lidos no brilho, por correlação com o gabarito e programação dinâmica. O gabarito sai, no navegador, do print de exemplo: o `tool/gerar_site.dart` grava `imagem_status/imagem1.png` como data URL em `site/js/print_exemplo.js` (carregado só na primeira leitura; data URL não bloqueia o canvas em `file://`), e os 15 números dele estão em `TEXTOS_DO_EXEMPLO`. No exemplo, o HP é **258305** (o 4º dígito é igual aos outros "3" do print, pixel a pixel). Leitura com nota abaixo de `NOTA_MINIMA` fica em branco para o jogador. Testado com o print de exemplo e com painéis montados com os dígitos dele, em PNG, JPEG (até qualidade 0,5) e escalas de 0,67 a 2, recortado ou no meio de uma tela cheia. A linha das resistências usa outra fonte, cinza e sem contorno, e ainda não é lida: faltam prints com os dígitos 3, 4, 5, 7, 8 e 9 nela. Ao ler, a edição troca os 15 números da grade e mantém as resistências já digitadas.
-- **[site/js/icones.js](site/js/icones.js)** é gerado da fonte Material Icons do Flutter SDK (os mesmos desenhos do app). Ícone novo no site: acrescente o nome (o de `Icons.<nome>`) em `ICONES` no [tool/extrair_icones_site.py](tool/extrair_icones_site.py) e rode `python tool/extrair_icones_site.py` (precisa do `fonttools`).
-- **[site/js/regras.js](site/js/regras.js)** é a cópia, em JS, das regras de `lib/` (agrupamento dos bosses e sets, aprimoramento com inteiros, guia de up, catálogo de peças, `CalculadoraBuild` e `EfeitoBonus`). **Ao mudar uma regra no app, mude aqui também.** Nenhuma tela calcula nada: elas só mostram o que sai de `Regras`.
-- **[site/js/ui.js](site/js/ui.js)** tem o `h()` (cria elementos; texto vira nó de texto, nunca HTML), as peças de tela reutilizáveis (como `shared_view/`) e as sobreposições (folha, diálogo, página por cima, menu, aviso rápido). Cada sobreposição entra no histórico, para o botão voltar do navegador fechá-la.
-- **[site/js/telas/](site/js/telas/)**: um arquivo por feature, cada tela devolve `{ titulo, elemento, aoMontar?, aoSair? }`. As rotas ficam em `app.js`, pelo endereço depois do `#` (`#/bosses`, `#/perfil/<id>` etc.). A vinheta só abre quem chega sem endereço e sem `prefers-reduced-motion`.
-- **[site/css/site.css](site/css/site.css)**: o tema do app em variáveis CSS (cores de `ThemeColor`, `AppSpacing`, `AppRadius`).
-- `replaceChildren()` escreve "null" para um filho nulo: filtre a lista antes (o `h()` já ignora nulos).
-- Para conferir no navegador sem janela: o Edge headless (`msedge --headless=new --screenshot`) tem largura mínima de uns 500 px e, com `--virtual-time-budget`, não avança animações nem transições de CSS. Use `--force-prefers-reduced-motion` para ver o estado final.
-
 ## Marca, ícone e splash
 
 O emblema do app é um SVG só: [assets/marca/emblema.svg](assets/marca/emblema.svg). Os PNGs do ícone e da splash nativa ficam em [marca/](marca/) e saem dele. Para mudar o emblema:
@@ -189,7 +172,8 @@ As configurações estão no fim do `pubspec.yaml`. A splash nativa usa a cor de
 - Configuração alinhada à do NIT: AGP 8.3.2, Kotlin 1.9.24, Gradle 8.6 e Java 17. Com a versão anterior (AGP 7.3, Kotlin 1.7) o `shared_preferences_android` não compila.
 - `compileSdk = 35`, porque o plugin do ML Kit compila contra o SDK 35. O `targetSdk` continua o do Flutter: mirar o 35 força o edge-to-edge no Android 15 e mexe no layout.
 - O ML Kit usa o modelo embutido (`com.google.mlkit:text-recognition`), então a leitura funciona offline desde o primeiro uso. Ele referencia os modelos de chinês, japonês etc., que não vão no APK. O [android/app/proguard-rules.pro](android/app/proguard-rules.pro) tem os `-dontwarn` que fazem o R8 do release passar.
-- Mudou algo no Android ou entrou plugin nativo? Rode `flutter build apk --release`: o R8 só roda no release.
+- **Sem internet no release.** O app não pede `INTERNET` no release: [android/app/src/release/AndroidManifest.xml](android/app/src/release/AndroidManifest.xml) tira a que o `com.google.android.datatransport` (telemetria do ML Kit) traz; debug e profile mantêm, para o hot reload. O manifesto principal tira o destino de envio da telemetria (`backend:...CctBackendFactory`), e então a biblioteca descarta os eventos sem tentar a rede; sem isso, o envio sem a permissão fecharia o app. O `ACCESS_NETWORK_STATE` (só ver se há conexão) fica, porque o enviador da biblioteca o consulta sem tratar o erro.
+- Mudou algo no Android ou entrou plugin nativo? Rode `flutter build apk --release`: o R8 só roda no release. Confira também as permissões do APK: `aapt dump permissions build/app/outputs/flutter-apk/app-release.apk` (o `aapt` fica em `build-tools` do Android SDK) não pode listar `android.permission.INTERNET`.
 
 ## Testes
 
