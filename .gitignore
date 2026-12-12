@@ -50,3 +50,7 @@ coverage/
 
 #Arquivo de geração de código
 **/*.g.dart
+
+#Arquivos do Claude Code
+/CLAUDE.md
+/.claude/ai_docs/
